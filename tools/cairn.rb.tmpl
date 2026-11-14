@@ -1,8 +1,10 @@
-class Cairn < Formula
-  desc "Knowledge in Open Knowledge Format (OKF) as a CLI and MCP server"
+class @CLASS@ < Formula
+  desc "Knowledge in Open Knowledge Format (OKF) as a CLI and MCP server@DESC_SUFFIX@"
   homepage "https://github.com/tkent/cairn-releases"
   version "@VERSION@"
   license "Apache-2.0"
+
+  conflicts_with "@CONFLICTS@", because: "both install the cairn binary"
 
   on_macos do
     on_arm do
