@@ -1,30 +1,30 @@
 class CairnDev < Formula
   desc "Knowledge in Open Knowledge Format (OKF) as a CLI and MCP server (development builds)"
   homepage "https://github.com/tkent/cairn-releases"
-  version "0.0.1-dev14"
+  version "0.0.1-dev15"
   license "Apache-2.0"
 
   conflicts_with "cairn", because: "both install the cairn binary"
 
   on_macos do
     on_arm do
-      url "https://github.com/tkent/cairn-releases/releases/download/v0.0.1-dev14/cairn_0.0.1-dev14_darwin_arm64.tar.gz"
-      sha256 "f81000b5df50fbfc3820e3cc641d7af9906c7c597b6036fefb646427b4345b75"
+      url "https://github.com/tkent/cairn-releases/releases/download/v0.0.1-dev15/cairn_0.0.1-dev15_darwin_arm64.tar.gz"
+      sha256 "35c8b2d9c748515dc8c74219f25ae220c868a94ffeac56699e6c9e2726bad38f"
     end
     on_intel do
-      url "https://github.com/tkent/cairn-releases/releases/download/v0.0.1-dev14/cairn_0.0.1-dev14_darwin_amd64.tar.gz"
-      sha256 "29671af31c0da5d8c47e6671f3ee41d1004e2108628f50bec57a023fa3664a28"
+      url "https://github.com/tkent/cairn-releases/releases/download/v0.0.1-dev15/cairn_0.0.1-dev15_darwin_amd64.tar.gz"
+      sha256 "5500ff2cd1aaf0920dc2741cc55c87141e34416db9bdf6864d1305276f0f71f9"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/tkent/cairn-releases/releases/download/v0.0.1-dev14/cairn_0.0.1-dev14_linux_arm64.tar.gz"
-      sha256 "1df7b01a210ded636cacddf0ffb84aa15e3d3f6fe4789a1e3041a2e1fc565c34"
+      url "https://github.com/tkent/cairn-releases/releases/download/v0.0.1-dev15/cairn_0.0.1-dev15_linux_arm64.tar.gz"
+      sha256 "7c309bb1e5c777e834fbc9bfa1d2f5d742af6d04cf490c07a66663fc93ba86a3"
     end
     on_intel do
-      url "https://github.com/tkent/cairn-releases/releases/download/v0.0.1-dev14/cairn_0.0.1-dev14_linux_amd64.tar.gz"
-      sha256 "a061bb26c8bbcd360b7be2fc8adb278a592c6efb367a8812601b94b74f0da019"
+      url "https://github.com/tkent/cairn-releases/releases/download/v0.0.1-dev15/cairn_0.0.1-dev15_linux_amd64.tar.gz"
+      sha256 "0a3791602d0b4a0ae6ed301d4b47fdd11f64195b97b07df34b7f7cd58ba52517"
     end
   end
 
