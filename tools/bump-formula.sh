@@ -1,42 +1,42 @@
 #!/usr/bin/env bash
-# Render Formula/<formula>.rb from tools/cairn.rb.tmpl and a goreleaser checksums.txt.
+# Render Formula/<formula>.rb from tools/cunnan.rb.tmpl and a goreleaser checksums.txt.
 #
-# Usage: tools/bump-formula.sh <version> <checksums.txt> [cairn|cairn-dev]
+# Usage: tools/bump-formula.sh <version> <checksums.txt> [cunnan|cunnan-dev]
 #   version: no leading "v", matching goreleaser's {{.Version}}.
-#   cairn (default):  stable releases only, X.Y.Z.
-#   cairn-dev:        development builds only, X.Y.Z-devN.
+#   cunnan (default):  stable releases only, X.Y.Z.
+#   cunnan-dev:        development builds only, X.Y.Z-devN.
 # The two formulas install the same binary, so each conflicts with the other.
 #
-# Only renders and syntax-checks; the caller (cairn's release workflow) commits and
+# Only renders and syntax-checks; the caller (cunnan's release workflow) commits and
 # pushes.
 set -euo pipefail
 
-usage() { echo "usage: $0 <version> <checksums.txt> [cairn|cairn-dev]" >&2; exit 2; }
+usage() { echo "usage: $0 <version> <checksums.txt> [cunnan|cunnan-dev]" >&2; exit 2; }
 [ $# -eq 2 ] || [ $# -eq 3 ] || usage
 version=$1
 sums=$2
-formula=${3:-cairn}
+formula=${3:-cunnan}
 here=$(cd "$(dirname "$0")" && pwd)
-tmpl="$here/cairn.rb.tmpl"
+tmpl="$here/cunnan.rb.tmpl"
 out="$here/../Formula/$formula.rb"
 
 case "$formula" in
-  cairn)
+  cunnan)
     [[ $version =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]] || {
-      echo "refusing version '$version' for cairn: need stable X.Y.Z (no leading v, no pre-release)" >&2; exit 1; }
-    class=Cairn other=cairn-dev desc_suffix=""
+      echo "refusing version '$version' for cunnan: need stable X.Y.Z (no leading v, no pre-release)" >&2; exit 1; }
+    class=Cunnan other=cunnan-dev desc_suffix=""
     ;;
-  cairn-dev)
+  cunnan-dev)
     [[ $version =~ ^[0-9]+\.[0-9]+\.[0-9]+-dev[0-9]+$ ]] || {
-      echo "refusing version '$version' for cairn-dev: need X.Y.Z-devN (no leading v)" >&2; exit 1; }
-    class=CairnDev other=cairn desc_suffix=" (development builds)"
+      echo "refusing version '$version' for cunnan-dev: need X.Y.Z-devN (no leading v)" >&2; exit 1; }
+    class=CunnanDev other=cunnan desc_suffix=" (development builds)"
     ;;
   *) usage ;;
 esac
 [ -f "$sums" ] || { echo "no such checksums file: $sums" >&2; exit 1; }
 
 sha_for() {
-  local name="cairn_${version}_$1.tar.gz" sha
+  local name="cunnan_${version}_$1.tar.gz" sha
   sha=$(awk -v n="$name" '$2 == n || $2 == "*"n { print $1 }' "$sums")
   [[ $sha =~ ^[0-9a-f]{64}$ ]] || { echo "missing or bad sha256 for $name in $sums" >&2; exit 1; }
   echo "$sha"

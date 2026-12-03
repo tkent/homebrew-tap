@@ -1,10 +1,10 @@
-class CairnDev < Formula
+class CunnanDev < Formula
   desc "Knowledge in Open Knowledge Format (OKF) as a CLI and MCP server (development builds)"
-  homepage "https://github.com/tkent/cairn-releases"
+  homepage "https://github.com/tkent/cunnan-releases"
   version "0.0.1-dev16"
   license "Apache-2.0"
 
-  conflicts_with "cairn", because: "both install the cairn binary"
+  conflicts_with "cunnan", because: "both install the cunnan binary"
 
   on_macos do
     on_arm do
@@ -29,7 +29,7 @@ class CairnDev < Formula
   end
 
   def install
-    bin.install "cairn"
+    bin.install "cairn" => "cunnan" # dev16 predates the rename; the next release re-renders this file
   end
 
   def caveats
@@ -39,6 +39,6 @@ class CairnDev < Formula
   end
 
   test do
-    assert_match version.to_s, shell_output("#{bin}/cairn --version")
+    assert_match version.to_s, shell_output("#{bin}/cunnan --version")
   end
 end
