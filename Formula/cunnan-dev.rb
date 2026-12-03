@@ -1,35 +1,35 @@
 class CunnanDev < Formula
   desc "Knowledge in Open Knowledge Format (OKF) as a CLI and MCP server (development builds)"
   homepage "https://github.com/tkent/cunnan-releases"
-  version "0.0.1-dev16"
+  version "0.0.1-dev17"
   license "Apache-2.0"
 
   conflicts_with "cunnan", because: "both install the cunnan binary"
 
   on_macos do
     on_arm do
-      url "https://github.com/tkent/cairn-releases/releases/download/v0.0.1-dev16/cairn_0.0.1-dev16_darwin_arm64.tar.gz"
-      sha256 "207c950f7a50f8866cb5d75a032f2272f22d85845c6c0160b1dbe7c17f7e232a"
+      url "https://github.com/tkent/cunnan-releases/releases/download/v0.0.1-dev17/cunnan_0.0.1-dev17_darwin_arm64.tar.gz"
+      sha256 "4a19714ef77b0d03ef970ab00dd36ec31e8e633a6a872e6165bd899adf7ebfa2"
     end
     on_intel do
-      url "https://github.com/tkent/cairn-releases/releases/download/v0.0.1-dev16/cairn_0.0.1-dev16_darwin_amd64.tar.gz"
-      sha256 "583c22eabcd54adba5cedbf5973bc7187241232ee81be1129f7e75e5190b33e3"
+      url "https://github.com/tkent/cunnan-releases/releases/download/v0.0.1-dev17/cunnan_0.0.1-dev17_darwin_amd64.tar.gz"
+      sha256 "b18e2b04837f08d5c65d0604ed5a7a9699452b46fc3b7bb53594a527dbee6a07"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/tkent/cairn-releases/releases/download/v0.0.1-dev16/cairn_0.0.1-dev16_linux_arm64.tar.gz"
-      sha256 "74747cebe7efb290d9d74b4f7cfd14d0b43a84d4460d2326a1525c7ab1c12978"
+      url "https://github.com/tkent/cunnan-releases/releases/download/v0.0.1-dev17/cunnan_0.0.1-dev17_linux_arm64.tar.gz"
+      sha256 "a0a8a19faafa010357cbf7682a9316aa5a66703a414bde3a3205cdc2838ac4b8"
     end
     on_intel do
-      url "https://github.com/tkent/cairn-releases/releases/download/v0.0.1-dev16/cairn_0.0.1-dev16_linux_amd64.tar.gz"
-      sha256 "b72f198b77cce21856621f64f1fe9ee0b545ccd2076ede58ce16635d5ea23e95"
+      url "https://github.com/tkent/cunnan-releases/releases/download/v0.0.1-dev17/cunnan_0.0.1-dev17_linux_amd64.tar.gz"
+      sha256 "62f84c32d1df20f0fa37d6b7a5ec826ccab25d3fd1a01bd3c0c1cf0c380d946c"
     end
   end
 
   def install
-    bin.install "cairn" => "cunnan" # dev16 predates the rename; the next release re-renders this file
+    bin.install "cunnan"
   end
 
   def caveats
