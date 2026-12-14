@@ -1,30 +1,30 @@
 class CunnanDev < Formula
   desc "Knowledge in Open Knowledge Format (OKF) as a CLI and MCP server (development builds)"
   homepage "https://github.com/tkent/cunnan-releases"
-  version "0.0.1-dev17"
+  version "0.0.1-dev19"
   license "Apache-2.0"
 
   conflicts_with "cunnan", because: "both install the cunnan binary"
 
   on_macos do
     on_arm do
-      url "https://github.com/tkent/cunnan-releases/releases/download/v0.0.1-dev17/cunnan_0.0.1-dev17_darwin_arm64.tar.gz"
-      sha256 "4a19714ef77b0d03ef970ab00dd36ec31e8e633a6a872e6165bd899adf7ebfa2"
+      url "https://github.com/tkent/cunnan-releases/releases/download/v0.0.1-dev19/cunnan_0.0.1-dev19_darwin_arm64.tar.gz"
+      sha256 "3d8b4821b8f2f4b3a0a9a8fd080bb8b51092bf3e5eb5d2af74c2b1093689fa73"
     end
     on_intel do
-      url "https://github.com/tkent/cunnan-releases/releases/download/v0.0.1-dev17/cunnan_0.0.1-dev17_darwin_amd64.tar.gz"
-      sha256 "b18e2b04837f08d5c65d0604ed5a7a9699452b46fc3b7bb53594a527dbee6a07"
+      url "https://github.com/tkent/cunnan-releases/releases/download/v0.0.1-dev19/cunnan_0.0.1-dev19_darwin_amd64.tar.gz"
+      sha256 "6c7e7c1f96f3d08befbe372f492b83761672f8cfde75903769e78e4890f96824"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/tkent/cunnan-releases/releases/download/v0.0.1-dev17/cunnan_0.0.1-dev17_linux_arm64.tar.gz"
-      sha256 "a0a8a19faafa010357cbf7682a9316aa5a66703a414bde3a3205cdc2838ac4b8"
+      url "https://github.com/tkent/cunnan-releases/releases/download/v0.0.1-dev19/cunnan_0.0.1-dev19_linux_arm64.tar.gz"
+      sha256 "fa0c0c8ceb090449af5bb852a98906fffe114b499ab2471cc1e983f59dfd9267"
     end
     on_intel do
-      url "https://github.com/tkent/cunnan-releases/releases/download/v0.0.1-dev17/cunnan_0.0.1-dev17_linux_amd64.tar.gz"
-      sha256 "62f84c32d1df20f0fa37d6b7a5ec826ccab25d3fd1a01bd3c0c1cf0c380d946c"
+      url "https://github.com/tkent/cunnan-releases/releases/download/v0.0.1-dev19/cunnan_0.0.1-dev19_linux_amd64.tar.gz"
+      sha256 "11ab0edc0a499d38a0b6821beb3fd3830875efb7da03a04a39a83bfe8c08007f"
     end
   end
 
