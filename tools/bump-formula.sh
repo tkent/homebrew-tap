@@ -4,7 +4,7 @@
 # Usage: tools/bump-formula.sh <version> <checksums.txt> [cunnan|cunnan-dev]
 #   version: no leading "v", matching goreleaser's {{.Version}}.
 #   cunnan (default):  stable releases only, X.Y.Z.
-#   cunnan-dev:        development builds only, X.Y.Z-devN.
+#   cunnan-dev:        development builds only, X.Y.Z-dev.N (X.Y.Z-devN before 0.0.1-dev.21).
 # The two formulas install the same binary, so each conflicts with the other.
 #
 # Only renders and syntax-checks; the caller (cunnan's release workflow) commits and
@@ -27,8 +27,8 @@ case "$formula" in
     class=Cunnan other=cunnan-dev desc_suffix=""
     ;;
   cunnan-dev)
-    [[ $version =~ ^[0-9]+\.[0-9]+\.[0-9]+-dev[0-9]+$ ]] || {
-      echo "refusing version '$version' for cunnan-dev: need X.Y.Z-devN (no leading v)" >&2; exit 1; }
+    [[ $version =~ ^[0-9]+\.[0-9]+\.[0-9]+-dev\.[0-9]+$ ]] || {
+      echo "refusing version '$version' for cunnan-dev: need X.Y.Z-dev.N (no leading v)" >&2; exit 1; }
     class=CunnanDev other=cunnan desc_suffix=" (development builds)"
     ;;
   *) usage ;;
