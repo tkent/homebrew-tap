@@ -29,7 +29,7 @@ class @CLASS@ < Formula
   end
 
   def install
-    bin.install "cunnan", "cunnan-signin"
+    bin.install "cunnan"
   end
 
   def caveats
@@ -40,6 +40,5 @@ class @CLASS@ < Formula
 
   test do
     assert_match version.to_s, shell_output("#{bin}/cunnan --version")
-    assert_match version.to_s, shell_output("#{bin}/cunnan-signin --version")
   end
 end
