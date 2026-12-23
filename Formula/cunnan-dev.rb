@@ -1,30 +1,30 @@
 class CunnanDev < Formula
   desc "Knowledge in Open Knowledge Format (OKF) as a CLI and MCP server (development builds)"
   homepage "https://github.com/tkent/cunnan-releases"
-  version "0.0.1-dev.28"
+  version "0.0.1-dev.29"
   license "Apache-2.0"
 
   conflicts_with "cunnan", because: "both install the cunnan binary"
 
   on_macos do
     on_arm do
-      url "https://github.com/tkent/cunnan-releases/releases/download/v0.0.1-dev.28/cunnan_0.0.1-dev.28_darwin_arm64.tar.gz"
-      sha256 "cf2a93de7abba7184b812e2effb6d0ec8b796d93e8bbd96a0526da3871cbc6e5"
+      url "https://github.com/tkent/cunnan-releases/releases/download/v0.0.1-dev.29/cunnan_0.0.1-dev.29_darwin_arm64.tar.gz"
+      sha256 "20e30fa73af141e9ff8512ab2384cacd8477d60c723aaf6bd97959f145f97160"
     end
     on_intel do
-      url "https://github.com/tkent/cunnan-releases/releases/download/v0.0.1-dev.28/cunnan_0.0.1-dev.28_darwin_amd64.tar.gz"
-      sha256 "802fb6ba5d4e81dd64a752f3bb136f502c25eef43c3c1a2457199ffe4f304a87"
+      url "https://github.com/tkent/cunnan-releases/releases/download/v0.0.1-dev.29/cunnan_0.0.1-dev.29_darwin_amd64.tar.gz"
+      sha256 "33ff673d88ce12a67e1ee5566f221a16a40ceac521630d59b710e0c872799fef"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/tkent/cunnan-releases/releases/download/v0.0.1-dev.28/cunnan_0.0.1-dev.28_linux_arm64.tar.gz"
-      sha256 "a4ea8e9149e6e520c82e35135aa31c928d24ad9c8972a59f1a55b63f6b60a2d2"
+      url "https://github.com/tkent/cunnan-releases/releases/download/v0.0.1-dev.29/cunnan_0.0.1-dev.29_linux_arm64.tar.gz"
+      sha256 "0e4848611d4c5bef516d0766481f517da09b0cfde6ddffdfec94131b36e0d232"
     end
     on_intel do
-      url "https://github.com/tkent/cunnan-releases/releases/download/v0.0.1-dev.28/cunnan_0.0.1-dev.28_linux_amd64.tar.gz"
-      sha256 "78887d24a713cdb9a994d5d29d37a30e5da32ac2be4854f7095e214630cddf77"
+      url "https://github.com/tkent/cunnan-releases/releases/download/v0.0.1-dev.29/cunnan_0.0.1-dev.29_linux_amd64.tar.gz"
+      sha256 "91779a2c0c857fddf8d7262cd67f0c8f805a887de2dfd0abaea77633ba4c4f8e"
     end
   end
 
